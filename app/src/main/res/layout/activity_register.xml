@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E5F5"
+    android:padding="28dp">
+
+    <!-- כותרת -->
+    <TextView
+        android:id="@+id/tvRegisterTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="יצירת חשבון"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#4A148C"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp" />
+
+    <!-- שדה 1: שם משתמש -->
+    <EditText
+        android:id="@+id/etRegUsername"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:hint="שם משתמש"
+        android:inputType="text"
+        android:textDirection="firstStrong"
+        android:gravity="right|center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#FFFFFF"
+        android:textColor="#4A148C"
+        android:textColorHint="#9575CD"
+        app:layout_constraintTop_toBottomOf="@id/tvRegisterTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <!-- שדה 2: סיסמה -->
+    <EditText
+        android:id="@+id/etRegPassword"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:hint="סיסמה (לפחות 6 תווים)"
+        android:inputType="textPassword"
+        android:textDirection="firstStrong"
+        android:gravity="right|center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#FFFFFF"
+        android:textColor="#4A148C"
+        android:textColorHint="#9575CD"
+        app:layout_constraintTop_toBottomOf="@id/etRegUsername"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- שדה 3: אימות סיסמה -->
+    <EditText
+        android:id="@+id/etRegConfirmPassword"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:hint="אימות סיסמה"
+        android:inputType="textPassword"
+        android:textDirection="firstStrong"
+        android:gravity="right|center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#FFFFFF"
+        android:textColor="#4A148C"
+        android:textColorHint="#9575CD"
+        app:layout_constraintTop_toBottomOf="@id/etRegPassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- כפתור הרשמה -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:text="הרשמה"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A1B9A"
+        app:layout_constraintTop_toBottomOf="@id/etRegConfirmPassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
